@@ -44,7 +44,7 @@ fact:     "My browser has more tabs open than my college books ever did."</pre>
       <p><em>"No regrets. Ship clean code."</em></p>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="./assets/levi-ackerman.gif" width="215" alt="Levi Ackerman — No Regrets" />
+      <img src="./assets/levi-ackerman.gif?v=2" width="215" alt="Levi Ackerman — No Regrets" />
     </td>
   </tr>
 </table>
