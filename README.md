@@ -32,6 +32,10 @@
 
 ### `00 //` About
 
+<table>
+  <tr>
+    <td width="72%" valign="middle">
+
 ```yaml
 name:     Himanshu Rathore (@himanshu-2l)
 degree:   B.Tech CSE (Data Science), 4th Year @ SSTC Bhilai
@@ -40,6 +44,15 @@ focus:    [5G/6G Handover AI, Explainable Graph Digital Twins, Voice RAG, Mobile
 active:   Competing in SIH 2026 · Publishing wireless ML research · Shipping ScrollStopper
 fact:     "My browser has more tabs open than my college books ever did."
 ```
+
+<blockquote><em>"No regrets. Ship clean code."</em></blockquote>
+
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="./assets/levi-ackerman.gif" width="215" alt="Levi Ackerman — No Regrets" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
