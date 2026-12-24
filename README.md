@@ -190,12 +190,6 @@ fact:     "My browser has more tabs open than my college books ever did."
 
 <div align="center">
 
-<picture>
-  <img alt="Contribution Grid Snake" src="https://raw.githubusercontent.com/himanshu-2l/himanshu-2l/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
-<br/><br/>
-
 <img src="https://github-readme-stats.vercel.app/api?username=himanshu-2l&show_icons=true&bg_color=0D1117&border_color=21262D&title_color=FF4D4D&icon_color=E03131&text_color=C9D1D9&ring_color=E03131" height="175" alt="GitHub Stats" />
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu-2l&layout=compact&langs_count=8&bg_color=0D1117&border_color=21262D&title_color=FF4D4D&text_color=C9D1D9" height="175" alt="Top Languages" />
