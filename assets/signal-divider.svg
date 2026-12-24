@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" fill="none">
+  <defs>
+    <linearGradient id="lineBase" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21262D" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#21262D" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#8B0000" stop-opacity="0.9"/>
+      <stop offset="85%" stop-color="#21262D" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#21262D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseStroke" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E03131" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#E03131" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FF8787" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#E03131" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E03131" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .trace {
+        stroke-dasharray: 220 1100;
+        animation: runTrace 5s linear infinite;
+      }
+      @keyframes runTrace {
+        from { stroke-dashoffset: 1320; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+  <line x1="0" y1="16" x2="1200" y2="16" stroke="url(#lineBase)" stroke-width="1"/>
+  <path d="M0 16 H548 L560 16 L570 7 L580 25 L591 3 L602 28 L612 16 L622 12 L630 16 H1200" stroke="#30363D" stroke-width="1.2" fill="none" opacity="0.65"/>
+  <path class="trace" d="M0 16 H548 L560 16 L570 7 L580 25 L591 3 L602 28 L612 16 L622 12 L630 16 H1200" stroke="url(#pulseStroke)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="591" cy="16" r="2.2" fill="#E03131" opacity="0.85"/>
+</svg>
